@@ -28,8 +28,8 @@ python agent\chat_basico.py
 ## Fases
 
 1. [x] Entorno y chat básico
-2. [ ] Base de datos SQLite (`python db\cargar_catalogo.py`, pendiente de verificar)
-3. [ ] Servidor MCP
+2. [x] Base de datos SQLite (`python db\cargar_catalogo.py`)
+3. [ ] Servidor MCP (`python mcp_server\server.py`, pendiente de verificar con el Inspector)
 4. [ ] Agente conectado al MCP
 5. [ ] Imágenes en la UI
 6. [ ] Mejoras (embeddings, memoria)
