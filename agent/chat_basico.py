@@ -24,7 +24,12 @@ def main() -> None:
     if not api_key:
         sys.exit("Falta ANTHROPIC_API_KEY. Copia .env.example a .env y rellénala.")
 
-    model = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-5")
+    model = os.getenv("ANTHROPIC_MODEL")
+    if not model:
+        raise SystemExit(
+            "Falta ANTHROPIC_MODEL en .env. Ejecuta 'python agent\\listar_modelos.py' "
+            "para ver los modelos disponibles."
+        )
     client = Anthropic(api_key=api_key)
     historial: list[dict] = []
 
